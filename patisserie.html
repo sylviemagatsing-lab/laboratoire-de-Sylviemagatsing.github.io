@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOMES DELICES</title>
+    <link rel="stylesheet" href="patisserie.css">
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+    <header>
+        <div class="logo">Gomes Délices</div>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#produits">Nos specialites</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Vos évènements sur mesure, la douceur en plus</h1>
+            <p>Pour tous vos désirs en patisserie: Anniversaires, Mariages, Baptêmes, cérémonies traditionnelles.</p>
+            <a href="https://wa.me" target="_blank" class="btn-main"><i class="fab fa-whatsapp"></i>Commandez sur whatsapp</a>
+        </div>
+    </section>
+    <section id="produits" class="services">
+        <h2>Nos spécialités & Réalisations</h2>
+        <p class="section-sous-titre">Cliquez sur une photo pour l'agrandir</p>
+        <div class="categorie-galerie">
+            <h3><i class="fas fa-birthday-cake"></i>Gâteaux d'anniversaire</h3>
+            <div class="gid-photos-4">
+                <div class="carte-photo">
+                    <img src="image/anniversaire1 (1).jpg" alt="gateau anniversaire 1">
+                </div>
+                <div class="carte-photo">
+                    <img src="image/anniversaire1 (2).jpg" alt="gateau anniversaire 2">
+                </div>
+                <div class="carte-photo">
+                    <img src="image/anniversaire1 (3).jpg" alt="gateau anniversaire 3">
+                </div>
+                <div class="carte-photo">
+                    <img src="image/anniversaire1 (4).jpg" alt="gateau anniversaire 4">
+                </div>
+                <div class="carte-photo">
+                    <img src="image/anniversaire1 (7).jpg" alt="gateau anniversaire 5">
+                </div>
+                <div class="carte-photo">
+                    <img src="image/anniversaire1 (6).jpg" alt="gateau anniversaire 6">
+                </div>
+                <div class="carte-photo">
+                    <img src="image/anniversaire1 (5).jpg" alt="gateau anniversaire 6">
+                </div>
+                <div class="carte-photo">
+                    <img src="image/anniversaire1 (8).jpg" alt="gateau anniversaire 6">
+                </div>
+                <h3><i class="fas fa-birthday-cake"></i>Gâteaux de Mariage</h3>
+                <div class="gid-photos-4">
+                    <div class="carte-photo">
+                        <img src="image/mariage (1).jpg" alt="gateau de mariage">
+                    </div>
+                    <div class="carte-photo">
+                        <img src="image/mariage (2).jpg" alt="gateau de mariage">
+                    </div>
+                    <div class="carte-photo">
+                        <img src="image/mariage (3).jpg" alt="gateau de mariage">
+                    </div>
+                    <div class="carte-photo">
+                        <img src="image/mariage (4).jpg" alt="gateau de mariage">
+                    </div>
+                </div>        
+            </div>
+        </div>
+        <div class="categorie-galerie">
+            <h3><i class="fas fa-cookie-bite"></i>Douceurs et Amuse-bouches</h3>
+            <div class="grid-photos-2">
+                <div class="carte-photo-detail">
+                    <img src="image/crepes1 (1).jpg" alt="crêpes mouelleuses">
+                    <img src="image/crepes1 (2).jpg" alt="crêpes mouelleuses">
+                    <img src="image/crepes1 (4).jpg" alt="crêpes mouelleuses">
+                    <img src="image/crepe.jpg" alt="crêpes mouelleuses">
+                    <img src="image/pili1 (2).jpg" alt="crêpes mouelleuses">
+
+                    <h4>Crêpes gourmandes</h4>
+                </div>
+                <div class="carte-photo-detail">
+                    <img src="image/pili1 (1).jpg" alt="pili et neems">
+                    <img src="image/pili1 (4).jpg" alt="pili et neems">
+                    <img src="image/pili1 (3).jpg" alt="pili et neems">
+                    <img src="image/pili1 (5).jpg" alt="pili et neems">
+                    <img src="image/pili1 (6).jpg" alt="pili et neems">
+                    <h4>Les pilis et neems salés</h4>
+                </div>
+                <div class="carte-photo-detail">
+                    <img src="image/cake1 (1).jpg" alt="cake">
+                    <img src="image/cake1 (2).jpg" alt="cake">
+                    <img src="image/cake1 (3).jpg" alt="cake">
+                    <img src="image/cake1 (5).jpg" alt="cake">
+                    <img src="image/cake1 (4).jpg" alt="cake">
+                    <h4>Cake et Pop cake</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="commande-section" class="formulaire-section">
+        <h2>Commande</h2>
+        <p>Remplissez ce formulaire, les détails seront automatiquement envoyés à notre whatsapp!</p>
+
+        <form id="formulaire-commande">
+            <div class="groupe-champ">
+                <label for="nom">votre nom complet :</label>
+                <input type="text" id="nom" required placeholder="Ex: Jean Dupont">
+            </div>
+
+            <div class="groupe-champ">
+                <label for="type-gateau">Que souhaitez-vous commander?</label>
+                <select id="type-gateau" required>
+                    <option value="">-- choisissez une spécialité --</option>
+                    <option value="Gâteau d'anniversaire">gâteau d'Anniversaire</option>
+                    <option value="Gâteau de Mariage">Gâteau de Mariage</option>
+                    <option value="Crêpes">Crêpes</option>
+                    <option value="Pilis">Pilis</option>
+                    <option value="Neems">Neems</option>
+                    <option value="Cake">Cake</option>
+                    <option value="Pop cake">Pop cake</option>
+                </select>
+            </div>
+            <button type="submit" class="btn-envoyer">Préparer ma commande</button>
+        </form>
+    </section>    
+    <section id="contact" class="contact">
+        <h2>Notre Localisation</h2>
+        <p class="adresse-text"><i class="fas fa-map-market-alt"></i>Cameroun, Yaoundé (livraison possible dans toute la zone)</p>
+        <h2>Bien vouloir nous contacter aux numéros:</h2>
+        <div class="contact-liens">
+            <a href="tel:+237674725645" class="contact-item"><i class="fas fa-phone-alt"></i>674725645</a>
+            <a href="tel:+237659286571" class="contact-item"><i class="fas fa-phone-alt"></i>659286571</a>
+            <a href="tel:+237673928858" class="contact-item"><i class="fas fa-phone-alt"></i>673928858</a>
+            <a href="tel:+237691388304" class="contact-item"><i class="fas fa-phone-alt"></i>691388304</a>
+        </div>
+    </section>
+    <footer>
+        <p>&copy;2026 Gomes Délices. Tous droits réservés.</p>
+    </footer>
+    <script src="patisserie.js"></script>
+</body>
+</html>
